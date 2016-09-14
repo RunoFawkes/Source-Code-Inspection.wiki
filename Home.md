@@ -15,4 +15,5 @@ Fornecer um software que controle a venda automática de tickets de trem em uma 
 ## Documentação
 
 [Documentação no formato Wiki](https://github.com/RunoFawkes/Source-Code-Inspection/wiki/Documenta%C3%A7%C3%A3o)
-[Documentação original](https://github.com/RunoFawkes/Source-Code-Inspection/wiki/Documenta%C3%A7%C3%A3o)
+
+[Documentação original](https://github.com/RunoFawkes/Source-Code-Inspection/blob/master/Documentacao.pdf)
