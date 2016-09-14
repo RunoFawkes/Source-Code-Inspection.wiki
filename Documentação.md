@@ -131,12 +131,3 @@ sua operação.
 ---
 
 **É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.**
-
-
-
-
-
-
-
-
-
