@@ -36,6 +36,8 @@ sua operação.
 | ------------- |:-------------:|
 | 1. O Cliente insere uma nota de papelmoeda. | - |
 | - | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
+| - | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
+| - | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
 
 
 
