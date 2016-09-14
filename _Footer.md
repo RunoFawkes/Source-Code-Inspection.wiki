@@ -1,0 +1,3 @@
+Copyright 2016 Mauricio D Angelo Fernandes. Todos os direitos reservados
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/80x15.png" /></a><br />Esta obra está licenciada com uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Atribuição Não-Comercial 4.0 Internacional</a>
