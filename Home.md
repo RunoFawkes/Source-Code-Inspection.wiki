@@ -8,7 +8,11 @@ Este documento trata da documentação do software TicketMachine
 
 **TIA:** 31302378
 
-
 ## Proposta
 
 Fornecer um software que controle a venda automática de tickets de trem em uma máquina de auto-atendimento.
+
+## Documentação
+
+[Documentação no formato Wiki](https://github.com/RunoFawkes/Source-Code-Inspection/wiki/Documenta%C3%A7%C3%A3o)
+[Documentação original](https://github.com/RunoFawkes/Source-Code-Inspection/wiki/Documenta%C3%A7%C3%A3o)
