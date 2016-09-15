@@ -12,4 +12,4 @@ Este documento trata da documentação do software TicketMachine
 
 [Documentação no formato Wiki](https://github.com/RunoFawkes/Source-Code-Inspection/wiki/Documenta%C3%A7%C3%A3o)
 
-[Documentação original](https://github.com/RunoFawkes/Source-Code-Inspection/blob/master/Documentacao.pdf)
+[Documentação original](https://github.com/RunoFawkes/Source-Code-Inspection/blob/master/doc/documentacao.pdf)
